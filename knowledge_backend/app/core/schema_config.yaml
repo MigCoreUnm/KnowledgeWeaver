@@ -1,0 +1,21 @@
+# A list of allowed entity types (node labels) for the knowledge graph.
+entities:
+  - Organization
+  - Person
+  - Policy
+  - Project
+  - Department
+  - Location
+  - Key_Concept
+  - Document
+
+# A list of allowed relationship types (edge labels) between entities.
+relationships:
+  - WORKS_FOR       # (Person) -> (Organization or Department)
+  - MANAGES         # (Person) -> (Project or Department)
+  - APPLIES_TO      # (Policy) -> (Organization, Department, or Person)
+  - REFERENCES      # (Policy or Document) -> (Document)
+  - CONTAINS        # (Document) -> (Key_Concept)
+  - PART_OF         # (Department) -> (Organization)
+  - LOCATED_IN      # (Organization or Department) -> (Location)
+  - AFFECTS         # (Policy or Project) -> (Person, Department, etc.)

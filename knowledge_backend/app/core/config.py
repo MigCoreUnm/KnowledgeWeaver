@@ -5,7 +5,10 @@ class Settings(BaseSettings):
     NEO4J_URI: str
     NEO4J_USERNAME: str
     NEO4J_PASSWORD: str
-
+    neo4j_database: str
+    aura_instanceid: str
+    aura_instancename: str
+    
     class Config:
         env_file = ".env"
 
